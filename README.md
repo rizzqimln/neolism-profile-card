@@ -25,9 +25,7 @@ A digital business card. Photo, name, what I do, how to reach me, and links to m
 
 - HTML for the structure
 - Vanilla CSS for layout, styling and themes
-- JavaScript for the theme switching logic, nothing else
-
-No dependencies, no bundler, no package manager.
+- JavaScript for the theme switching logic
 
 ## Design
 
