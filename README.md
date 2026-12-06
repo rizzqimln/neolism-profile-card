@@ -8,7 +8,7 @@ You can check my digital business card at: https://rizzqimln.my.id
 
 ## What is this
 
-A digital business card. Photo, name, what I do, how to reach me, and links to my work. The theme can be switched with the button in the top left corner.
+A digital profile card. Photo, name, what I do, how to reach me, and links to my work. The theme can be switched with the button in the top left corner.
 
 ## What's on the page
 
