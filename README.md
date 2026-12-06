@@ -1,4 +1,4 @@
-![Neolism profile card preview](preview.png)
+![Neolism profile card preview](preview2.png)
 
 # Neolism
 
