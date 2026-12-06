@@ -29,7 +29,7 @@ A digital business card. Photo, name, what I do, how to reach me, and links to m
 
 ## Design
 
-Thick black borders, flat color labels for each section, and a dotted grid background. Everything lives in a single narrow card centered on the page. Inspired by neobrutalism design
+Thick black borders, flat color labels for each section, and a dotted grid background. Everything lives in a single narrow card centered on the page. Inspired by Neobrutalism design.
 
 ## Run it locally
 
